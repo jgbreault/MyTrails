@@ -4,22 +4,51 @@ MyTrails is a project exploring my personal backpacking statistics, featuring a 
 
 ## Data
 
-- **`data/MyTrails.csv`**
-    - My 58 completed backpacking trails
-- **`data/alltrails-data.csv`**
+- **`Data/My_Trails/my_trails.csv`** / **`my_trails_simplified.csv`**
+    - My 56 completed backpacking trails, one row per trail
+- **`Data/My_Days/my_days.csv`** / **`my_days_simplified.csv`**
+    - Each trail split into one row per day, on its GPS track's campsites
+- **`Data/USA_Trails/alltrails-data.csv`**
     - All 3,195 trails in USA national parks, a Kaggle dataset (no longer available) originally scraped from AllTrails
     - Filtered down to 808 backpacking trails for training since I am only interested in backpacking trails
+- **`Data/GPS/`**
+    - My raw GPS tracks (Komoot exports), one `.gpx` per trail. Not every trail has one.
+- **`Data/Weather/`**
+    - Cached hourly temperature and precipitation per trail, fetched from [Open-Meteo](https://open-meteo.com)'s historical archive. For a trail with a GPS track, each hiking hour is sampled at the track position reached by then (assuming a constant pace), and overnight hours are sampled at that night's campsite; a trail with no track just gets every hour at the trailhead's coordinates. Each trail's very first hour's precipitation is null, since it reflects rain from before the trip started.
+
+## `Code/populate_empty_data.py`
+
+Fills in any missing data in `Data/My_Trails/my_trails.csv` and rebuilds the other three CSVs from it:
+
+- Validates that every trail has a name, country, coordinates, and start/end dates
+- Fills in `num_days` from the dates if missing (and checks it if not)
+- Fills in weather stats from `Data/Weather/<trail>_weather.csv`, fetching and caching it first if missing, then aggregates the hourly data to a daily max/min/total
+- Fills in distance/elevation/slope stats from `Data/GPS/<trail>.gpx`, and splits each trail into its daily rows by matching the GPX's campsite waypoints to the track
+
+A trail missing a GPX file is simply skipped for the geospatial stats and daily rows - not every trail has one.
+
+Run it from inside `Code/`, since its paths are relative to that folder.
+
+## Notebooks
+
+- **`Code/my_trails.ipynb`**: statistics and visualizations across my full trail list, the same for the USA national park dataset, and the difficulty/enjoyment prediction experiment below
+- **`Code/my_days.ipynb`**: a route map, a distance/elevation/slope profile, and a temperature/precipitation plot, generated both for one named trail and for every trail (saved to `Plots/My_Trails/Single_Trail_Plots/Route_Maps/`, `Plots/My_Trails/Single_Trail_Plots/Distance_Elevation/`, and `Plots/My_Trails/Single_Trail_Plots/Weather/`)
 
 ## Plots
 
-![Elevation gain vs. distance by number of days](images/MyBackpackingTrailsElevationGainvsDistancebyNumberofDays.png)
-![Cumulative distance](images/MyBackpackingTrailsCumulativeDistance.png)
-![Distance grouped by park](images/MyBackpackingTrailsDistancebyPark.png)
-![Day count by day of year](images/MyBackpackingTrailsDayCountbyDayofYear.png)
-![Day count by day of week and month](images/MyBackpackingTrailsDayCountbyDayofWeekandMonth.png)
-![Trail count by difficulty and enjoyment](images/USABackpackingTrailsTrailCountbyDifficultyandEnjoyment.png)
-![Elevation gain vs. distance by difficulty](images/USABackpackingTrailsElevationGainvsDistancebyDifficulty.png)
-![Elevation gain vs. distance with estimated difficulty](images/MyBackpackingTrailsElevationGainvsDistancewithEstimatedDifficulty.png)
+![Elevation gain vs. distance by number of days](Plots/My_Trails/Multi_Trail_Plots/MyBackpackingTrailsElevationGainvsDistancebyNumberofDays.png)
+![Cumulative distance](Plots/My_Trails/Multi_Trail_Plots/MyBackpackingTrailsCumulativeDistance.png)
+![Distance grouped by park](Plots/My_Trails/Multi_Trail_Plots/MyBackpackingTrailsDistancebyPark.png)
+![Weather summary](Plots/My_Trails/Multi_Trail_Plots/MyBackpackingTrailsWeatherSummary.png)
+![Day count by day of year](Plots/My_Trails/Multi_Trail_Plots/MyBackpackingTrailsDayCountbyDayofYear.png)
+![Day count by day of week and month](Plots/My_Trails/Multi_Trail_Plots/MyBackpackingTrailsDayCountbyDayofWeekandMonth.png)
+![Trail count by difficulty and enjoyment](Plots/USA_Trails/USABackpackingTrailsTrailCountbyDifficultyandEnjoyment.png)
+![Elevation gain vs. distance by difficulty](Plots/USA_Trails/USABackpackingTrailsElevationGainvsDistancebyDifficulty.png)
+![Elevation gain vs. distance with estimated difficulty](Plots/My_Trails/Multi_Trail_Plots/MyBackpackingTrailsElevationGainvsDistancewithEstimatedDifficulty.png)
+
+![Example route map](Plots/My_Trails/Single_Trail_Plots/Route_Maps/Laugavegur.png)
+![Example distance, elevation, and slope profile](Plots/My_Trails/Single_Trail_Plots/Distance_Elevation/Laugavegur.png)
+![Example temperature and precipitation](Plots/My_Trails/Single_Trail_Plots/Weather/Laugavegur.png)
 
 ## Machine Learning
 
@@ -102,10 +131,28 @@ For both difficulty and enjoyment, the same procedure is run:
 
 ```
 MyTrails/
-├── MyTrails.ipynb         # Clean & explore the data, train models, predict, visualize
-├── data/
-│   ├── MyTrails.csv       # My own completed backpacking trails
-│   └── alltrails-data.csv # USA national park trail dataset (AllTrails)
-├── images/                # Generated plots
+├── Code/
+│   ├── populate_empty_data.py  # Fills in missing trail/day data and rebuilds the CSVs below
+│   ├── my_trails.ipynb         # Stats, visualizations, and the ML experiment
+│   └── my_days.ipynb           # Per-day route/elevation/weather plots, one trail and all trails
+├── Data/
+│   ├── My_Trails/
+│   │   ├── my_trails.csv       # My own completed backpacking trails
+│   │   └── my_trails_simplified.csv
+│   ├── My_Days/
+│   │   ├── my_days.csv         # Each trail split into one row per day
+│   │   └── my_days_simplified.csv
+│   ├── USA_Trails/
+│   │   └── alltrails-data.csv  # USA national park trail dataset (AllTrails)
+│   ├── Weather/                # Cached hourly weather per trail
+│   └── GPS/                    # My raw GPS tracks (.gpx)
+├── Plots/                      # Generated plots
+│   ├── My_Trails/
+│   │   ├── Multi_Trail_Plots/
+│   │   └── Single_Trail_Plots/
+│   │       ├── Route_Maps/
+│   │       ├── Distance_Elevation/
+│   │       └── Weather/
+│   └── USA_Trails/
 └── README.md
 ```
