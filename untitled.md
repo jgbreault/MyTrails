@@ -1,0 +1,140 @@
+Steps:
+- Set up new file structure
+    - my_trails.csv
+    - [TRAILNAME_with underscores].gpx DO THIS AFTER
+    - 
+- Git commit
+- Archive My Trail stats in Drive
+- Make new My Trail stats in Drive with the right columns
+- Save as csv to project
+- Prompt:
+
+I am looking to completely restructure this project like so. Follow my coding styling and documentations styling. Don't comment things too much, only where really needed. Use common variables for plot styling witihin the notebooks where you can. I know I am missing GPX files for some of the trails, in the code if one is missing just skip. After doing all this below here, clean up the old slop in the repo.
+
+- populate_empty_data.py
+    - loop through *my_trails.csv*
+        - Err if missing any of the following (message with all that are missing):
+            - trail_name
+            - country
+            - latitude
+            - longitude
+            - start_date
+            - end_date
+        - If num_trails is populated and not right according to dates, err. If not populated, calcualte from start_date and end_date
+        - If missing any weather data (below), check for [TRAILNAME with underscores]_weather.csv. Fetch from API (with err handling for http codes) and save if not there
+            - max_temp
+            - min_temp
+            - precipitation
+        - If missing any geospatial data (below), then calculate from *[TRAILNAME_with underscores].gpx*, err if missing
+            - distance
+            - elevation_gain
+            - elevation_loss
+            - dist_per_day
+            - gain_per_day
+            - loss_per_day
+            - max_elevation
+            - min_elevation
+            - max_slope
+            - avg_slope
+        - Loop through every day, spliting gps tracks on campsites (err if num campsites != num_days - 1), building a new dataframe, even if a my_days.csv is already saved
+            - trail_name
+            - park
+            - province
+            - country
+            - latitiude
+            - longitude
+            - elevation
+            - date
+            - distance
+            - elevation_gain
+            - elevation_loss
+            - max_elevation
+            - min_elevation
+            - max_slope
+            - avg_slope
+            - max_temp
+            - min_temp
+            - precipitation
+    - save my_trails.csv, my_trails_simplified.csv, my_days.csv, and my_days_simplified.csv with columns in a section way below
+- my_trails.ipynb
+    - As is, but with my good ol' weather plot (find it from my git history, I had it once but it is now deleted)
+- my_days.ipynb
+    - Generate 3 plots for 1 named trail (1 repo per plot, not trail)
+        - route map
+        - distance/elevation/slope
+        - Temp and Rain over time
+    - Generate plots for all trails and save
+        - route map in *Route_Maps*
+        - distance/elevation/slope in *Distance_Elevation_Plots*
+        - Temp and Rain over time in *Weather_Plots*
+- README
+
+My Trails:
+- trail_name
+- park
+- province
+- country
+- latitiude
+- longitude
+- start_date
+- end_date
+- num_days
+- distance
+- elevation_gain
+- elevation_loss
+- dist_per_day
+- gain_per_day
+- loss_per_day
+- max_elevation
+- min_elevation
+- max_slope
+- avg_slope
+- max_temp
+- min_temp
+- precipitation
+- route
+- route_extension
+
+My Simplified Trails:
+- trail_name
+- park
+- province
+- country
+- num_days
+- distance
+- elevation_gain
+- max_temp
+- min_temp
+- precipitation
+
+My Days:
+- trail_name
+- park
+- province
+- country
+- latitiude
+- longitude
+- date
+- distance
+- elevation_gain
+- elevation_loss
+- max_elevation
+- min_elevation
+- max_slope
+- avg_slope
+- max_temp
+- min_temp
+- precipitation
+
+My Simplified Days:
+- trail_name
+- park
+- province
+- country
+- date
+- distance
+- elevation_gain
+- max_temp
+- min_temp
+- precipitation
+
