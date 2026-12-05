@@ -1,109 +1,109 @@
 trail_name,park,province,country,latitude,longitude,date,distance,elevation_gain,elevation_loss,max_elevation,min_elevation,max_slope,avg_slope,max_temp,min_temp,precipitation
 Field Trip Failure,Algonquin,Ontario,Canada,45.56065,-78.493465,2012-06-16,5.6,101,70,458,402,4.9,1.8,26.6,18.6,0.0
-Field Trip Failure,Algonquin,Ontario,Canada,45.575473,-78.516732,2012-06-17,5.1,28,66,459,399,3.5,1.1,24.5,16.6,0.0
+Field Trip Failure,Algonquin,Ontario,Canada,45.575473,-78.516732,2012-06-17,5.1,28,66,459,399,3.5,1.1,25.4,16.6,0.0
 Hypothermia Party,Algonquin,Ontario,Canada,45.51561,-78.816159,2021-10-15,11.1,210,159,536,411,7.9,1.9,20.3,13.8,3.1
 Hypothermia Party,Algonquin,Ontario,Canada,45.482845,-78.862926,2021-10-16,12.6,180,181,518,461,7.3,1.6,13.5,6.9,7.5
-Hypothermia Party,Algonquin,Ontario,Canada,45.463319,-78.797851,2021-10-17,9.0,108,159,536,411,4.9,1.6,9.0,5.9,1.9
+Hypothermia Party,Algonquin,Ontario,Canada,45.463319,-78.797851,2021-10-17,9.0,108,159,536,411,4.9,1.6,9.8,5.9,1.8
 Lake Faya,Algonquin,Ontario,Canada,45.549118,-78.511595,2021-10-22,6.3,124,85,472,404,5.6,2.1,5.1,0.9,0.0
 Lake Faya,Algonquin,Ontario,Canada,45.549151,-78.511568,2021-10-23,12.4,183,181,512,434,6.9,1.8,6.7,1.3,0.0
-Lake Faya,Algonquin,Ontario,Canada,45.573197,-78.525034,2021-10-24,6.3,85,121,471,403,5.4,2.1,7.1,3.1,0.0
-Minnesing,Algonquin,Ontario,Canada,45.586627,-78.590377,2022-03-26,5.2,46,49,470,446,3.0,1.0,4.0,-3.4,1.8
-Minnesing,Algonquin,Ontario,Canada,45.555753,-78.602732,2022-03-27,12.3,143,143,518,444,4.6,1.4,-4.6,-12.6,1.4
+Lake Faya,Algonquin,Ontario,Canada,45.573197,-78.525034,2021-10-24,6.3,85,121,471,403,5.4,2.1,8.6,3.1,0.1
+Minnesing,Algonquin,Ontario,Canada,45.586627,-78.590377,2022-03-26,5.2,46,49,470,446,3.0,1.0,4.6,-3.4,1.8
+Minnesing,Algonquin,Ontario,Canada,45.555753,-78.602732,2022-03-27,12.3,143,143,518,444,4.6,1.4,-4.6,-12.6,1.5
 Bad Echo,Bon Echo,Ontario,Canada,44.92427,-77.261868,2022-05-13,3.8,49,25,343,297,3.5,1.3,27.7,16.1,0.0
 Bad Echo,Bon Echo,Ontario,Canada,44.924271,-77.26187,2022-05-14,6.6,46,47,340,313,2.6,0.7,27.1,13.2,3.9
-Bad Echo,Bon Echo,Ontario,Canada,44.902512,-77.245612,2022-05-15,3.8,27,45,343,301,3.1,1.3,24.9,13.0,0.3
+Bad Echo,Bon Echo,Ontario,Canada,44.902512,-77.245612,2022-05-15,3.8,27,45,343,301,3.1,1.3,25.4,13.0,1.6
 Witchy Waterslide,Algonquin,Ontario,Canada,45.853083,-77.729795,2022-07-21,5.3,57,56,272,224,5.2,1.4,26.4,19.2,0.1
 Witchy Waterslide,Algonquin,Ontario,Canada,45.853058,-77.729756,2022-07-22,9.7,79,80,250,219,2.6,1.0,27.3,16.4,0.0
-Witchy Waterslide,Algonquin,Ontario,Canada,45.867387,-77.756041,2022-07-23,4.3,50,52,272,224,4.9,1.5,26.4,18.8,2.5
+Witchy Waterslide,Algonquin,Ontario,Canada,45.867387,-77.756041,2022-07-23,4.3,50,52,272,224,4.9,1.5,28.3,18.8,5.0
 Hawk Ridge,Halfway Lake,Ontario,Canada,46.909068,-81.666307,2022-09-03,3.2,67,17,477,410,5.1,1.6,19.3,10.0,0.0
-Hawk Ridge,Halfway Lake,Ontario,Canada,46.904299,-81.642855,2022-09-04,14.0,115,165,492,410,4.3,1.2,14.7,7.8,0.0
+Hawk Ridge,Halfway Lake,Ontario,Canada,46.904299,-81.642855,2022-09-04,14.0,115,165,492,410,4.3,1.2,17.2,7.8,0.0
 Pukaskwa Loop,Pukaskwa,Ontario,Canada,48.561437,-86.237386,2022-09-06,20.9,288,264,271,183,7.2,1.5,18.7,14.1,0.0
-Pukaskwa Loop,Pukaskwa,Ontario,Canada,48.591445,-86.290237,2022-09-07,8.8,76,101,234,183,5.6,1.3,20.8,13.2,0.1
+Pukaskwa Loop,Pukaskwa,Ontario,Canada,48.591445,-86.290237,2022-09-07,8.8,76,101,234,183,5.6,1.3,23.4,13.2,0.1
 Giant's Toe Birding,Sleeping Giant,Ontario,Canada,48.302122,-88.937764,2022-09-08,12.4,103,144,234,183,7.9,1.3,22.0,18.2,0.6
-Giant's Toe Birding,Sleeping Giant,Ontario,Canada,48.340364,-88.822179,2022-09-09,20.3,470,437,464,182,13.4,3.2,19.5,12.4,21.4
-Towab,Lake Superior,Ontario,Canada,47.377006,-84.534979,2022-09-12,10.1,198,230,318,202,14.1,2.4,19.2,14.9,6.8
-Towab,Lake Superior,Ontario,Canada,47.35082,-84.582283,2022-09-13,10.1,229,198,319,202,14.2,2.4,19.9,13.5,0.0
+Giant's Toe Birding,Sleeping Giant,Ontario,Canada,48.340364,-88.822179,2022-09-09,20.3,470,437,464,182,13.4,3.2,19.5,12.0,22.4
+Towab,Lake Superior,Ontario,Canada,47.377006,-84.534979,2022-09-12,10.1,198,230,318,202,14.1,2.4,19.0,14.9,6.8
+Towab,Lake Superior,Ontario,Canada,47.35082,-84.582283,2022-09-13,10.1,229,198,319,202,14.2,2.4,20.3,13.5,0.0
 Brule Bushwack,Algonquin,Ontario,Canada,45.634458,-78.877199,2022-10-14,9.4,85,51,499,440,4.1,1.1,8.9,5.0,0.0
 Brule Bushwack,Algonquin,Ontario,Canada,45.634494,-78.877186,2022-10-15,1.4,20,19,493,473,2.1,1.5,8.6,3.3,5.6
 Brule Bushwack,Algonquin,Ontario,Canada,45.634519,-78.877177,2022-10-16,14.3,100,103,496,445,2.4,0.8,7.6,0.5,1.8
-Brule Bushwack,Algonquin,Ontario,Canada,45.603569,-78.954097,2022-10-17,8.1,26,57,472,439,1.7,0.6,6.3,-0.1,3.1
-Mizzy Lake,Algonquin,Ontario,Canada,45.579078,-78.691189,2023-03-18,5.2,54,43,463,430,2.2,1.0,-3.8,-9.5,0.6
-Mizzy Lake,Algonquin,Ontario,Canada,45.542667,-78.695459,2023-03-19,6.2,44,41,461,438,2.3,0.8,-9.9,-15.5,0.4
+Brule Bushwack,Algonquin,Ontario,Canada,45.603569,-78.954097,2022-10-17,8.1,26,57,472,439,1.7,0.6,7.1,-0.1,4.7
+Mizzy Lake,Algonquin,Ontario,Canada,45.579078,-78.691189,2023-03-18,5.2,54,43,463,430,2.2,1.0,-3.8,-9.5,1.1
+Mizzy Lake,Algonquin,Ontario,Canada,45.542667,-78.695459,2023-03-19,6.2,44,41,461,438,2.3,0.8,-7.5,-15.5,0.4
 Snake Lake,Queen Elizabeth II,Ontario,Canada,44.887285,-78.872715,2023-05-05,9.5,94,95,357,293,4.7,0.9,13.2,4.8,0.0
 Snake Lake,Queen Elizabeth II,Ontario,Canada,44.887283,-78.872715,2023-05-06,5.8,34,34,323,306,1.9,0.7,18.5,4.3,0.0
-Snake Lake,Queen Elizabeth II,Ontario,Canada,44.859485,-78.815915,2023-05-07,9.5,95,83,358,293,4.8,0.9,17.0,5.2,0.1
-Mama Bruce,Smokey Head - White Bluff,Ontario,Canada,45.048139,-81.269852,2023-08-04,4.8,27,30,210,190,2.3,0.7,22.7,18.8,0.2
+Snake Lake,Queen Elizabeth II,Ontario,Canada,44.859485,-78.815915,2023-05-07,9.5,95,83,358,293,4.8,0.9,17.0,5.2,1.1
+Mama Bruce,Smokey Head - White Bluff,Ontario,Canada,45.048139,-81.269852,2023-08-04,4.8,27,30,210,190,2.3,0.7,22.7,18.8,0.6
 Mama Bruce,Smokey Head - White Bluff,Ontario,Canada,45.048147,-81.269913,2023-08-05,2.4,30,30,213,189,3.4,1.5,21.8,16.6,0.0
-Mama Bruce,Smokey Head - White Bluff,Ontario,Canada,45.020523,-81.283732,2023-08-06,5.1,35,31,208,187,2.6,0.8,22.2,16.5,0.0
-La Cloche Silhouette,Killarney,Ontario,Canada,46.079642,-81.293904,2023-08-27,19.1,365,269,372,195,8.8,2.1,20.1,12.7,0.0
+Mama Bruce,Smokey Head - White Bluff,Ontario,Canada,45.020523,-81.283732,2023-08-06,5.1,35,31,208,187,2.6,0.8,22.5,16.5,0.0
+La Cloche Silhouette,Killarney,Ontario,Canada,46.079642,-81.293904,2023-08-27,19.1,365,269,372,195,8.8,2.1,21.1,12.7,0.0
 La Cloche Silhouette,Killarney,Ontario,Canada,46.138974,-81.30657,2023-08-28,12.9,220,268,362,226,8.3,2.4,20.9,12.7,0.0
 La Cloche Silhouette,Killarney,Ontario,Canada,46.145143,-81.387638,2023-08-29,7.7,259,195,384,250,12.0,3.4,17.2,11.6,8.7
 La Cloche Silhouette,Killarney,Ontario,Canada,46.109794,-81.450959,2023-08-30,16.7,268,379,387,203,12.7,1.9,18.2,9.1,2.2
-La Cloche Silhouette,Killarney,Ontario,Canada,46.014159,-81.402658,2023-08-31,21.0,281,292,316,185,8.9,1.3,19.8,8.1,0.0
+La Cloche Silhouette,Killarney,Ontario,Canada,46.014159,-81.402658,2023-08-31,21.0,281,292,316,185,8.9,1.3,20.6,8.1,0.0
 Sheldon Lake,Queen Elizabeth II,Ontario,Canada,44.857966,-78.855951,2023-10-14,6.6,40,46,322,293,2.9,0.7,12.4,6.1,0.0
-Sheldon Lake,Queen Elizabeth II,Ontario,Canada,44.859485,-78.815915,2023-10-15,11.3,93,80,334,284,3.5,0.9,7.1,6.3,1.7
-Algonquin Pinnacle,Algonquin,Ontario,Canada,45.649051,-78.257402,2023-12-02,12.4,230,83,561,414,5.6,1.3,-0.4,-8.1,0.0
-Algonquin Pinnacle,Algonquin,Ontario,Canada,45.612926,-78.337319,2023-12-03,12.4,83,218,561,425,5.6,1.3,-3.6,-8.8,0.5
+Sheldon Lake,Queen Elizabeth II,Ontario,Canada,44.859485,-78.815915,2023-10-15,11.3,93,80,334,284,3.5,0.9,7.1,6.3,2.1
+Algonquin Pinnacle,Algonquin,Ontario,Canada,45.649051,-78.257402,2023-12-02,12.4,230,83,561,414,5.6,1.3,-0.6,-8.1,0.0
+Algonquin Pinnacle,Algonquin,Ontario,Canada,45.612926,-78.337319,2023-12-03,12.4,83,218,561,425,5.6,1.3,-3.5,-8.8,1.9
 Track and Tower,Algonquin,Ontario,Canada,45.547741,-78.569008,2024-01-27,3.1,37,50,453,417,4.5,1.7,2.0,-0.5,0.0
-Track and Tower,Algonquin,Ontario,Canada,45.559696,-78.578365,2024-01-28,5.5,140,128,501,417,6.7,2.5,0.4,-1.6,0.0
+Track and Tower,Algonquin,Ontario,Canada,45.559696,-78.578365,2024-01-28,5.5,140,128,501,417,6.7,2.5,1.0,-1.6,0.0
 Slide Lake Loop,Frontenac,Ontario,Canada,44.538125,-76.495306,2024-08-16,7.2,28,36,179,164,1.7,0.5,28.2,21.5,1.3
 Slide Lake Loop,Frontenac,Ontario,Canada,44.538098,-76.495257,2024-08-17,17.1,123,124,189,138,2.8,0.8,25.1,19.3,16.1
-Slide Lake Loop,Frontenac,Ontario,Canada,44.518465,-76.540678,2024-08-18,5.8,39,28,182,165,2.2,0.7,22.6,19.4,1.4
+Slide Lake Loop,Frontenac,Ontario,Canada,44.518465,-76.540678,2024-08-18,5.8,39,28,182,165,2.2,0.7,23.6,19.4,3.0
 East Coast Trail,,Newfoundland,Canada,47.525349,-52.654809,2024-09-07,16.7,338,337,211,0,15.5,2.3,19.0,14.5,0.0
-East Coast Trail,,Newfoundland,Canada,47.464289,-52.707967,2024-09-08,19.1,290,310,112,1,9.2,2.0,18.7,14.5,1.3
-Long Range Traverse,Gros Morne,Newfoundland,Canada,49.662216,-57.627454,2024-09-15,9.8,586,112,577,30,20.4,6.7,13.4,7.4,0.0
+East Coast Trail,,Newfoundland,Canada,47.464289,-52.707967,2024-09-08,19.1,290,310,112,1,9.2,2.0,19.2,14.5,1.3
+Long Range Traverse,Gros Morne,Newfoundland,Canada,49.662216,-57.627454,2024-09-15,9.8,586,112,577,30,20.4,6.7,12.3,7.4,0.0
 Long Range Traverse,Gros Morne,Newfoundland,Canada,49.602819,-57.705285,2024-09-16,11.2,415,333,703,470,10.4,3.4,16.2,8.8,5.1
-Long Range Traverse,Gros Morne,Newfoundland,Canada,49.565457,-57.832278,2024-09-17,19.8,416,973,793,29,10.1,4.4,22.4,11.5,0.0
-Green Gardens,Gros Morne,Newfoundland,Canada,49.508218,-58.099263,2024-09-19,3.8,32,219,245,29,8.5,4.2,15.3,11.5,0.0
-Green Gardens,Gros Morne,Newfoundland,Canada,49.490478,-58.07706,2024-09-20,11.4,313,126,246,12,8.5,2.9,13.5,9.9,0.0
+Long Range Traverse,Gros Morne,Newfoundland,Canada,49.565457,-57.832278,2024-09-17,19.8,416,973,793,29,10.1,4.4,22.9,11.5,0.0
+Green Gardens,Gros Morne,Newfoundland,Canada,49.508218,-58.099263,2024-09-19,3.8,32,219,245,29,8.5,4.2,15.6,11.5,0.0
+Green Gardens,Gros Morne,Newfoundland,Canada,49.490478,-58.07706,2024-09-20,11.4,313,126,246,12,8.5,2.9,14.5,9.9,0.0
 John on the Bruce,Smokey Head - White Bluff,Ontario,Canada,45.048139,-81.269852,2024-10-04,6.5,79,78,224,185,4.3,1.4,17.6,12.9,0.0
 John on the Bruce,Smokey Head - White Bluff,Ontario,Canada,45.048147,-81.269913,2024-10-05,8.1,86,84,230,187,3.4,1.2,16.3,10.3,0.0
-John on the Bruce,Smokey Head - White Bluff,Ontario,Canada,45.092708,-81.272264,2024-10-06,6.6,71,77,223,179,6.1,1.3,18.0,12.7,8.6
+John on the Bruce,Smokey Head - White Bluff,Ontario,Canada,45.092708,-81.272264,2024-10-06,6.6,71,77,223,179,6.1,1.3,19.9,12.7,8.6
 Logging Museum,Algonquin,Ontario,Canada,45.542553,-78.25867,2024-12-14,0.9,1,5,403,398,0.7,0.4,-4.6,-12.1,0.0
-Logging Museum,Algonquin,Ontario,Canada,45.54408,-78.263072,2024-12-15,0.8,5,1,403,398,0.8,0.4,-7.1,-11.7,0.0
+Logging Museum,Algonquin,Ontario,Canada,45.54408,-78.263072,2024-12-15,0.8,5,1,403,398,0.8,0.4,-4.3,-11.7,0.0
 Silver Peak,Killarney,Ontario,Canada,46.031438,-81.379115,2025-05-03,4.0,34,28,213,195,3.5,0.9,10.9,4.2,0.0
 Silver Peak,Killarney,Ontario,Canada,46.083904,-81.274249,2025-05-04,15.8,335,290,372,199,8.6,2.5,18.2,2.9,0.0
 Silver Peak,Killarney,Ontario,Canada,46.085072,-81.275149,2025-05-05,0.6,3,0,256,253,1.2,0.3,21.4,4.8,0.0
-Silver Peak,Killarney,Ontario,Canada,46.013848,-81.40377,2025-05-06,38.9,861,915,524,194,10.9,2.7,16.1,9.8,4.4
+Silver Peak,Killarney,Ontario,Canada,46.013848,-81.40377,2025-05-06,38.9,861,915,524,194,10.9,2.7,16.9,10.6,5.1
 Cranberry Bog,Killarney,Ontario,Canada,46.024284,-81.401475,2025-05-08,1.4,22,7,216,193,3.5,1.4,12.4,5.6,0.0
 Cranberry Bog,Killarney,Ontario,Canada,46.025348,-81.391575,2025-05-09,1.4,7,13,215,202,2.1,0.9,13.9,2.9,0.0
-Cranberry Bog,Killarney,Ontario,Canada,46.018004,-81.397473,2025-05-10,3.6,26,33,212,194,2.6,1.0,13.1,5.9,0.0
+Cranberry Bog,Killarney,Ontario,Canada,46.018004,-81.397473,2025-05-10,3.6,26,33,212,194,2.6,1.0,14.0,5.9,0.0
 Greig's Caves,,Ontario,Canada,44.959832,-81.173565,2025-06-12,13.1,118,166,261,201,6.6,1.8,17.3,10.6,0.0
-Greig's Caves,,Ontario,Canada,44.958885,-81.226503,2025-06-13,5.8,37,45,218,190,2.7,1.0,10.5,8.8,1.5
+Greig's Caves,,Ontario,Canada,44.958885,-81.226503,2025-06-13,5.8,37,45,218,190,2.7,1.0,10.6,8.8,1.5
 Cape Croker,,Ontario,Canada,44.890759,-81.097482,2025-06-14,8.7,54,105,283,196,3.5,0.9,15.4,11.7,0.0
-Cape Croker,,Ontario,Canada,44.899685,-81.142306,2025-06-15,9.7,119,96,281,178,9.3,1.7,16.2,10.4,0.0
-Laugavegur,,,Iceland,63.857115,-19.226956,2025-06-27,21.5,574,633,1048,536,17.2,3.8,9.6,6.5,2.2
+Cape Croker,,Ontario,Canada,44.899685,-81.142306,2025-06-15,9.7,119,96,281,178,9.3,1.7,17.8,10.4,0.0
+Laugavegur,,,Iceland,63.857115,-19.226956,2025-06-27,21.5,574,633,1048,536,17.2,3.8,9.5,6.5,2.4
 Laugavegur,,,Iceland,63.766106,-19.372505,2025-06-28,20.1,303,366,597,470,9.4,2.2,10.7,5.7,5.6
 Laugavegur,,,Iceland,63.676313,-19.481459,2025-06-29,20.1,326,551,478,203,14.4,2.9,12.0,7.1,2.8
-Laugavegur,,,Iceland,63.52532,-19.511676,2025-06-30,24.1,809,1033,1016,22,19.0,4.7,11.0,2.6,6.5
+Laugavegur,,,Iceland,63.52532,-19.511676,2025-06-30,24.1,809,1033,1016,22,19.0,4.7,12.3,3.4,2.9
 Lion's Head,Lion's Head,Ontario,Canada,45.004323,-81.212275,2025-07-18,8.0,68,64,226,188,3.6,1.0,20.5,15.2,0.0
-Lion's Head,Lion's Head,Ontario,Canada,44.95871,-81.22642,2025-07-19,10.4,83,88,245,180,4.7,1.0,22.2,14.9,0.0
-Superior Sand Spit,Lake Superior,Ontario,Canada,47.494832,-84.8626,2025-07-24,5.9,56,146,302,183,7.1,2.0,21.5,13.2,0.3
-Superior Sand Spit,Lake Superior,Ontario,Canada,47.490156,-84.810941,2025-07-25,6.2,155,65,302,182,9.1,2.0,18.3,12.1,0.0
+Lion's Head,Lion's Head,Ontario,Canada,44.95871,-81.22642,2025-07-19,10.4,83,88,245,180,4.7,1.0,22.2,14.9,0.5
+Superior Sand Spit,Lake Superior,Ontario,Canada,47.494832,-84.8626,2025-07-24,5.9,56,146,302,183,7.1,2.0,21.5,13.2,7.9
+Superior Sand Spit,Lake Superior,Ontario,Canada,47.490156,-84.810941,2025-07-25,6.2,155,65,302,182,9.1,2.0,18.6,12.1,0.0
 Grassy Agony,Riding Mountain,Manitoba,Canada,50.782463,-100.324537,2025-07-30,16.2,41,35,598,572,0.9,0.3,21.5,14.9,0.0
-Grassy Agony,Riding Mountain,Manitoba,Canada,50.797619,-100.23671,2025-07-31,13.2,24,31,595,572,0.7,0.2,20.6,11.3,0.0
-Bertha Lake,Waterton Lakes,Alberta,Canada,49.031025,-113.936906,2025-08-14,6.0,505,21,1792,1287,10.6,4.8,19.6,9.1,0.8
-Bertha Lake,Waterton Lakes,Alberta,Canada,49.047019,-113.916952,2025-08-15,12.0,110,597,1827,1286,12.4,3.4,18.7,8.3,0.2
-Johnston Canyon,Banff,Alberta,Canada,51.34159,-115.904783,2025-08-17,17.0,626,93,1970,1437,7.2,2.5,16.7,8.6,0.0
-Johnston Canyon,Banff,Alberta,Canada,51.245285,-115.839791,2025-08-18,23.5,135,670,1971,1414,6.7,2.1,17.9,3.3,0.0
+Grassy Agony,Riding Mountain,Manitoba,Canada,50.797619,-100.23671,2025-07-31,13.2,24,31,595,572,0.7,0.2,21.6,11.3,0.0
+Bertha Lake,Waterton Lakes,Alberta,Canada,49.031025,-113.936906,2025-08-14,6.0,505,21,1792,1287,10.6,4.8,19.2,9.1,1.1
+Bertha Lake,Waterton Lakes,Alberta,Canada,49.047019,-113.916952,2025-08-15,12.0,110,597,1827,1286,12.4,3.4,19.2,8.3,0.2
+Johnston Canyon,Banff,Alberta,Canada,51.34159,-115.904783,2025-08-17,17.0,626,93,1970,1437,7.2,2.5,15.9,8.6,0.1
+Johnston Canyon,Banff,Alberta,Canada,51.245285,-115.839791,2025-08-18,23.5,135,670,1971,1414,6.7,2.1,19.0,2.5,0.0
 Tonquin Valley,Jasper,Alberta,Canada,52.734377,-118.159807,2025-08-22,9.2,509,30,1970,1491,5.7,3.4,18.2,8.8,0.0
 Tonquin Valley,Jasper,Alberta,Canada,52.693448,-118.24008,2025-08-23,15.4,337,233,2197,1970,7.0,2.1,18.9,5.4,0.0
-Tonquin Valley,Jasper,Alberta,Canada,52.783462,-118.077164,2025-08-24,24.5,263,845,2197,1491,6.9,2.5,24.1,10.6,0.0
-Joffre Lakes,Joffre Lakes,British Columbia,Canada,50.343943,-122.477045,2025-08-27,4.6,358,13,1579,1221,15.2,4.3,28.5,16.7,0.0
-Joffre Lakes,Joffre Lakes,British Columbia,Canada,50.36954,-122.498716,2025-08-28,4.7,9,357,1578,1220,15.3,4.1,21.7,11.9,0.0
-Buchan Bay,Okanagan Mountain,British Columbia,Canada,49.711821,-119.703774,2025-10-10,11.8,246,298,584,364,12.0,3.1,20.5,12.7,0.2
-Buchan Bay,Okanagan Mountain,British Columbia,Canada,49.778577,-119.611547,2025-10-11,11.8,298,237,585,366,11.9,3.0,12.2,9.2,1.6
-Icey Grotto,Bruce Peninsula,Ontario,Canada,45.240317,-81.517309,2025-12-16,5.8,23,23,189,181,1.7,0.5,2.3,-1.5,0.2
-Icey Grotto,Bruce Peninsula,Ontario,Canada,45.236872,-81.522817,2025-12-17,3.1,7,7,191,187,0.8,0.2,3.4,1.8,0.0
-Okanagan Mountain,Okanagan Mountain,British Columbia,Canada,49.720736,-119.626107,2026-05-22,14.8,1167,269,1557,416,12.1,5.7,20.1,10.9,0.2
-Okanagan Mountain,Okanagan Mountain,British Columbia,Canada,49.781474,-119.591328,2026-05-23,15.2,264,1197,1540,367,12.3,5.7,25.4,10.3,0.0
-Spectrum Lake,Monashee,British Columbia,Canada,50.504183,-118.294826,2026-06-24,5.8,179,63,1037,868,6.0,2.3,26.1,16.1,0.5
+Tonquin Valley,Jasper,Alberta,Canada,52.783462,-118.077164,2025-08-24,24.5,263,845,2197,1491,6.9,2.5,25.1,10.6,0.0
+Joffre Lakes,Joffre Lakes,British Columbia,Canada,50.343943,-122.477045,2025-08-27,4.6,358,13,1579,1221,15.2,4.3,26.8,16.7,0.0
+Joffre Lakes,Joffre Lakes,British Columbia,Canada,50.36954,-122.498716,2025-08-28,4.7,9,357,1578,1220,15.3,4.1,24.7,11.9,0.0
+Buchan Bay,Okanagan Mountain,British Columbia,Canada,49.711821,-119.703774,2025-10-10,11.8,246,298,584,364,12.0,3.1,20.7,12.7,0.2
+Buchan Bay,Okanagan Mountain,British Columbia,Canada,49.778577,-119.611547,2025-10-11,11.8,298,237,585,366,11.9,3.0,13.3,9.2,2.1
+Icey Grotto,Bruce Peninsula,Ontario,Canada,45.240317,-81.517309,2025-12-16,5.8,23,23,189,181,1.7,0.5,2.3,-1.8,0.2
+Icey Grotto,Bruce Peninsula,Ontario,Canada,45.236872,-81.522817,2025-12-17,3.1,7,7,191,187,0.8,0.2,3.4,1.4,0.0
+Okanagan Mountain,Okanagan Mountain,British Columbia,Canada,49.720736,-119.626107,2026-05-22,14.8,1167,269,1557,416,12.1,5.7,18.1,10.9,0.3
+Okanagan Mountain,Okanagan Mountain,British Columbia,Canada,49.781474,-119.591328,2026-05-23,15.2,264,1197,1540,367,12.3,5.7,26.0,10.3,0.1
+Spectrum Lake,Monashee,British Columbia,Canada,50.504183,-118.294826,2026-06-24,5.8,179,63,1037,868,6.0,2.3,25.4,16.1,0.6
 Spectrum Lake,Monashee,British Columbia,Canada,50.504186,-118.294826,2026-06-25,9.3,780,782,1742,981,19.3,8.4,21.3,14.4,6.6
-Spectrum Lake,Monashee,British Columbia,Canada,50.503762,-118.360787,2026-06-26,5.8,65,179,1038,869,5.8,2.3,15.6,11.6,2.6
-Orphan Lake,Lake Superior,Ontario,Canada,47.485553,-84.837518,2026-07-10,3.3,28,119,302,183,7.1,2.6,24.2,19.1,0.2
+Spectrum Lake,Monashee,British Columbia,Canada,50.503762,-118.360787,2026-06-26,5.8,65,179,1038,869,5.8,2.3,17.1,11.6,3.6
+Orphan Lake,Lake Superior,Ontario,Canada,47.485553,-84.837518,2026-07-10,3.3,28,119,302,183,7.1,2.6,24.8,19.1,0.4
 Orphan Lake,Lake Superior,Ontario,Canada,47.485556,-84.837517,2026-07-11,0.3,1,1,184,183,1.2,0.6,26.8,15.4,0.0
-Orphan Lake,Lake Superior,Ontario,Canada,47.490156,-84.810941,2026-07-12,8.7,210,118,303,181,9.9,2.5,22.3,15.8,0.0
-Heaven's Gate,Heaven's Gate,Ontario,Canada,46.125198,-81.773753,2026-10-13,3.2,71,82,313,242,6.7,2.6,12.0,8.0,1.0
-Heaven's Gate,Heaven's Gate,Ontario,Canada,46.128535,-81.736895,2026-10-14,6.5,205,186,323,237,10.4,3.0,10.5,7.6,0.0
-Head to Knees,Sleeping Giant,Ontario,Canada,48.360722,-88.874833,2026-10-16,6.1,85,119,269,191,5.6,1.9,8.7,5.8,0.0
-Head to Knees,Sleeping Giant,Ontario,Canada,48.340496,-88.822051,2026-10-17,25.8,977,953,495,184,22.0,4.9,10.0,5.3,0.0
+Orphan Lake,Lake Superior,Ontario,Canada,47.490156,-84.810941,2026-07-12,8.7,210,118,303,181,9.9,2.5,23.1,15.8,1.3
+Heaven's Gate,Heaven's Gate,Ontario,Canada,46.125198,-81.773753,2026-10-13,3.2,71,82,313,242,6.7,2.6,12.0,8.0,1.1
+Heaven's Gate,Heaven's Gate,Ontario,Canada,46.128535,-81.736895,2026-10-14,6.5,205,186,323,237,10.4,3.0,11.2,7.6,0.0
+Head to Knees,Sleeping Giant,Ontario,Canada,48.360722,-88.874833,2026-10-16,6.1,85,119,269,191,5.6,1.9,8.7,4.2,0.0
+Head to Knees,Sleeping Giant,Ontario,Canada,48.340496,-88.822051,2026-10-17,25.8,977,953,495,184,22.0,4.9,10.1,5.3,0.0

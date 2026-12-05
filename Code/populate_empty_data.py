@@ -23,7 +23,7 @@ GPX_NAMESPACE = {"g": "http://www.topografix.com/GPX/1/1"}
 CAMPSITE_CLUSTER_RADIUS_METERS = 50
 
 HIKING_PACE_KMH = 3
-FIRST_LAST_DAY_OFFSET_HOURS = 2
+FIRST_LAST_DAY_OFFSET_HOURS = 0
 BASE_MIDPOINT_HOUR = 12
 
 REQUIRED_FIELDS = ["trail_name", "country", "latitude", "longitude", "start_date", "end_date"]
