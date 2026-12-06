@@ -21,6 +21,7 @@ WEATHER_DIR = Path("../Data/Weather")
 
 GPX_NAMESPACE = {"g": "http://www.topografix.com/GPX/1/1"}
 CAMPSITE_CLUSTER_RADIUS_METERS = 50
+LOOP_CLOSURE_RADIUS_METERS = 100
 
 HIKING_PACE_KMH = 3
 FIRST_LAST_DAY_OFFSET_HOURS = 0
@@ -119,6 +120,21 @@ def findCampsiteBoundaries(points, campsites):
     return boundaries
 
 
+def closeLoop(points):
+    """If a loop trail's last trackpoint is within LOOP_CLOSURE_RADIUS_METERS of its
+    first, GPS/DEM noise can leave them with slightly different recorded elevations
+    even though they're the same spot - which would otherwise show up as a non-zero
+    net elevation change over the trail. Snapping the last point onto the first
+    guarantees total elevation gain equals total elevation loss, as a true loop's
+    should. Also reports whether it did this, so the caller can exclude the resulting
+    synthetic final segment (real distance, fabricated elevation change) from slope
+    stats - it's not a real measured slope."""
+    first, last = points[0], points[-1]
+    if haversine(first[0], first[1], last[0], last[1]) < LOOP_CLOSURE_RADIUS_METERS:
+        return points[:-1] + [first], True
+    return points, False
+
+
 def parseGpx(gpxPath):
     root = ET.parse(gpxPath).getroot()
 
@@ -126,6 +142,7 @@ def parseGpx(gpxPath):
         (float(trkpt.get("lat")), float(trkpt.get("lon")), float(trkpt.find("g:ele", GPX_NAMESPACE).text))
         for trkpt in root.findall(".//g:trkpt", GPX_NAMESPACE)
     ]
+    points, loopClosed = closeLoop(points)
 
     campsites = []
     for wpt in root.findall(".//g:wpt", GPX_NAMESPACE):
@@ -133,7 +150,7 @@ def parseGpx(gpxPath):
         if name is not None and name.text == "Campsite":
             campsites.append((float(wpt.get("lat")), float(wpt.get("lon"))))
 
-    return points, campsites
+    return points, campsites, loopClosed
 
 
 def parseTrailTrack(trail, numDays):
@@ -143,7 +160,7 @@ def parseTrailTrack(trail, numDays):
     if not gpxPath.exists():
         return None
 
-    points, campsites = parseGpx(gpxPath)
+    points, campsites, loopClosed = parseGpx(gpxPath)
     boundaries = findCampsiteBoundaries(points, campsites)
     if len(boundaries) != numDays - 1:
         raise ValueError(
@@ -158,6 +175,11 @@ def parseTrailTrack(trail, numDays):
 
     elevations = np.array([point[2] for point in points])
     slopeAngles = np.degrees(np.arctan2(np.abs(np.diff(elevations)), np.diff(cumulativeDist)))
+    # The final segment's elevation change is fabricated by closeLoop, not measured -
+    # excluded from slope stats so it can't surface as a (possibly steep) max/avg slope.
+    slopeValid = np.ones(len(slopeAngles), dtype=bool)
+    if loopClosed:
+        slopeValid[-1] = False
 
     dayRows = []
     for dayNumber, (startIdx, endIdx) in enumerate(zip(segmentBounds[:-1], segmentBounds[1:]), start=1):
@@ -174,6 +196,10 @@ def parseTrailTrack(trail, numDays):
 
         dayElevations = elevations[startIdx:endIdx + 1]
         daySlopeAngles = slopeAngles[startIdx:endIdx]
+        daySlopeValid = slopeValid[startIdx:endIdx]
+        # Falls back to the full (unmasked) set on the off chance a day is nothing but
+        # that excluded final segment, rather than erroring on an empty max/mean.
+        validDaySlopeAngles = daySlopeAngles[daySlopeValid] if daySlopeValid.any() else daySlopeAngles
         endLat, endLon, endElevation = points[endIdx]
 
         dayRows.append({
@@ -186,9 +212,11 @@ def parseTrailTrack(trail, numDays):
             "elevation_loss": elevationLoss,
             "max_elevation": dayElevations.max(),
             "min_elevation": dayElevations.min(),
-            "max_slope": daySlopeAngles.max(),
-            "avg_slope": daySlopeAngles.mean(),
+            "max_slope": validDaySlopeAngles.max(),
+            "avg_slope": validDaySlopeAngles.mean(),
         })
+
+    validSlopeAngles = slopeAngles[slopeValid] if slopeValid.any() else slopeAngles
 
     distance = cumulativeDist[-1] / 1000
     trailGeospatial = {
@@ -200,8 +228,8 @@ def parseTrailTrack(trail, numDays):
         "loss_per_day": sum(row["elevation_loss"] for row in dayRows) / numDays,
         "max_elevation": elevations.max(),
         "min_elevation": elevations.min(),
-        "max_slope": slopeAngles.max(),
-        "avg_slope": slopeAngles.mean(),
+        "max_slope": validSlopeAngles.max(),
+        "avg_slope": validSlopeAngles.mean(),
     }
 
     return {

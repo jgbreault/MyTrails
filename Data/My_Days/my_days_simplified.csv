@@ -1,6 +1,9 @@
 trail_name,park,province,country,date,distance,elevation_gain,max_temp,min_temp,precipitation
 Field Trip Failure,Algonquin,Ontario,Canada,2012-06-16,5.6,101,26.6,18.6,0.0
 Field Trip Failure,Algonquin,Ontario,Canada,2012-06-17,5.1,28,25.4,16.6,0.0
+Grotto Meteors,Bruce Peninsula,Ontario,Canada,2020-10-20,8.2,57,8.1,6.3,0.1
+Grotto Meteors,Bruce Peninsula,Ontario,Canada,2020-10-21,19.7,132,11.4,7.8,11.5
+Grotto Meteors,Bruce Peninsula,Ontario,Canada,2020-10-22,16.6,117,9.6,7.6,0.0
 Hypothermia Party,Algonquin,Ontario,Canada,2021-10-15,11.1,210,20.3,13.8,3.1
 Hypothermia Party,Algonquin,Ontario,Canada,2021-10-16,12.6,180,13.5,6.9,7.5
 Hypothermia Party,Algonquin,Ontario,Canada,2021-10-17,9.0,108,9.8,5.9,1.8

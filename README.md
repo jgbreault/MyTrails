@@ -32,7 +32,7 @@ Run it from inside `Code/`, since its paths are relative to that folder.
 ## Notebooks
 
 - **`Code/my_trails.ipynb`**: statistics and visualizations across my full trail list, the same for the USA national park dataset, and the difficulty/enjoyment prediction experiment below
-- **`Code/my_days.ipynb`**: a route map, a distance/elevation/slope profile, and a temperature/precipitation plot, generated both for one named trail and for every trail (saved to `Plots/My_Trails/Single_Trail_Plots/Route_Maps/`, `Plots/My_Trails/Single_Trail_Plots/Distance_Elevation/`, and `Plots/My_Trails/Single_Trail_Plots/Weather/`)
+- **`Code/my_days.ipynb`**: a route map, a distance/elevation/slope profile, and a temperature/precipitation plot, generated both for one named trail and for every trail (saved to `Plots/My_Trails/Single_Trail_Plots/Route_Maps/`, `Plots/My_Trails/Single_Trail_Plots/Elevation_Distance/`, and `Plots/My_Trails/Single_Trail_Plots/Weather/`)
 
 ## Plots
 
@@ -47,7 +47,7 @@ Run it from inside `Code/`, since its paths are relative to that folder.
 ![Elevation gain vs. distance with estimated difficulty](Plots/My_Trails/Multi_Trail_Plots/MyBackpackingTrailsElevationGainvsDistancewithEstimatedDifficulty.png)
 
 ![Example route map](Plots/My_Trails/Single_Trail_Plots/Route_Maps/Laugavegur.png)
-![Example distance, elevation, and slope profile](Plots/My_Trails/Single_Trail_Plots/Distance_Elevation/Laugavegur.png)
+![Example distance, elevation, and slope profile](Plots/My_Trails/Single_Trail_Plots/Elevation_Distance/Laugavegur.png)
 ![Example temperature and precipitation](Plots/My_Trails/Single_Trail_Plots/Weather/Laugavegur.png)
 
 ## Machine Learning
@@ -151,7 +151,7 @@ MyTrails/
 │   │   ├── Multi_Trail_Plots/
 │   │   └── Single_Trail_Plots/
 │   │       ├── Route_Maps/
-│   │       ├── Distance_Elevation/
+│   │       ├── Elevation_Distance/
 │   │       └── Weather/
 │   └── USA_Trails/
 └── README.md
