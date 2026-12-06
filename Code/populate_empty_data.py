@@ -27,7 +27,7 @@ HIKING_PACE_KMH = 3
 FIRST_LAST_DAY_OFFSET_HOURS = 0
 BASE_MIDPOINT_HOUR = 12
 
-REQUIRED_FIELDS = ["trail_name", "country", "latitude", "longitude", "start_date", "end_date"]
+REQUIRED_FIELDS = ["trail_name", "country", "start_date", "end_date"]
 WEATHER_FIELDS = ["max_temp", "min_temp", "precipitation"]
 GEOSPATIAL_FIELDS = [
     "distance", "elevation_gain", "elevation_loss",
@@ -36,17 +36,17 @@ GEOSPATIAL_FIELDS = [
 ]
 
 MY_TRAILS_COLUMNS = [
-    "trail_name", "park", "province", "country", "latitude", "longitude",
+    "trail_name", "park", "province", "country",
     "start_date", "end_date", "num_days", "distance", "elevation_gain", "elevation_loss",
     "dist_per_day", "gain_per_day", "loss_per_day", "max_elevation", "min_elevation",
-    "max_slope", "avg_slope", "max_temp", "min_temp", "precipitation", "route", "route_extension",
+    "max_slope", "avg_slope", "max_temp", "min_temp", "precipitation", "route",
 ]
 MY_TRAILS_SIMPLIFIED_COLUMNS = [
     "trail_name", "park", "province", "country", "num_days",
     "distance", "elevation_gain", "max_temp", "min_temp", "precipitation",
 ]
 MY_DAYS_COLUMNS = [
-    "trail_name", "park", "province", "country", "latitude", "longitude", "date",
+    "trail_name", "park", "province", "country", "date",
     "distance", "elevation_gain", "elevation_loss", "max_elevation", "min_elevation",
     "max_slope", "avg_slope", "max_temp", "min_temp", "precipitation",
 ]
@@ -371,22 +371,6 @@ def fetchTrackHourlyWeather(trail, numDays, track, cache):
     return hourly[["day", "datetime", "temperature", "precipitation"]].round({"temperature": 1, "precipitation": 1})
 
 
-def fetchStationaryHourlyWeather(trail, numDays, cache):
-    """Hourly weather for a trail with NO GPX track: every hour of every day, sampled at
-    the trailhead's own coordinates (there's no track to interpolate a position from, and
-    no measured elevation to correct for, so Open-Meteo's own grid elevation is used)."""
-    hourRows = []
-    for dayOffset in range(numDays):
-        date = trail.start_date + timedelta(days=dayOffset)
-        for hour in range(24):
-            timestamp, temp, precip = weatherAtHour(trail.latitude, trail.longitude, None, date, hour, cache)
-            hourRows.append({"datetime": timestamp, "temperature": temp, "precipitation": precip})
-
-    hourly = pd.DataFrame(hourRows).sort_values("datetime").reset_index(drop=True)
-    hourly["day"] = [(timestamp.date() - trail.start_date).days + 1 for timestamp in hourly.datetime]
-    return hourly[["day", "datetime", "temperature", "precipitation"]].round({"temperature": 1, "precipitation": 1})
-
-
 def ensureHourlyWeather(trail, numDays, track, cache):
     """Hourly temp/precipitation for the whole trip, one row per hour. Cached per trail
     so re-running the script doesn't re-hit the API."""
@@ -394,10 +378,12 @@ def ensureHourlyWeather(trail, numDays, track, cache):
     if weatherPath.exists():
         return pd.read_csv(weatherPath, parse_dates=["datetime"])
 
-    if track is not None:
-        hourly = fetchTrackHourlyWeather(trail, numDays, track, cache)
-    else:
-        hourly = fetchStationaryHourlyWeather(trail, numDays, cache)
+    if track is None:
+        raise ValueError(
+            f"{trail.trail_name!r}: no GPX track - trailhead location (for weather) is "
+            f"looked up from the track, so one is needed before weather can be fetched"
+        )
+    hourly = fetchTrackHourlyWeather(trail, numDays, track, cache)
 
     # Each hour's precipitation is the rain that fell during the hour ENDING at that
     # timestamp (not starting at it), so the very first hour's value is rain from

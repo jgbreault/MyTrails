@@ -1,6 +1,11 @@
 trail_name,park,province,country,date,distance,elevation_gain,max_temp,min_temp,precipitation
+Grand Canyon,Grand Canyon,Arizona,USA,2009-05-22,11.5,31,26.2,12.3,20.1
+Grand Canyon,Grand Canyon,Arizona,USA,2009-05-23,16.1,1388,21.2,16.8,7.4
 Field Trip Failure,Algonquin,Ontario,Canada,2012-06-16,5.6,101,26.6,18.6,0.0
 Field Trip Failure,Algonquin,Ontario,Canada,2012-06-17,5.1,28,25.4,16.6,0.0
+Kepler Track,Fiordland, ,New Zealand,2019-11-28,25.7,452,19.2,10.7,1.1
+Kepler Track,Fiordland, ,New Zealand,2019-11-29,23.6,1195,18.7,6.8,0.6
+Kepler Track,Fiordland, ,New Zealand,2019-11-30,5.4,24,18.9,6.2,0.0
 Grotto Meteors,Bruce Peninsula,Ontario,Canada,2020-10-20,8.2,57,8.1,6.3,0.1
 Grotto Meteors,Bruce Peninsula,Ontario,Canada,2020-10-21,19.7,132,11.4,7.8,11.5
 Grotto Meteors,Bruce Peninsula,Ontario,Canada,2020-10-22,16.6,117,9.6,7.6,0.0
@@ -11,27 +16,34 @@ Lake Faya,Algonquin,Ontario,Canada,2021-10-22,6.3,124,5.1,0.9,0.0
 Lake Faya,Algonquin,Ontario,Canada,2021-10-23,12.4,183,6.7,1.3,0.0
 Lake Faya,Algonquin,Ontario,Canada,2021-10-24,6.3,85,8.6,3.1,0.1
 Minnesing,Algonquin,Ontario,Canada,2022-03-26,5.2,46,4.6,-3.4,1.8
-Minnesing,Algonquin,Ontario,Canada,2022-03-27,12.3,143,-4.6,-12.6,1.5
+Minnesing,Algonquin,Ontario,Canada,2022-03-27,12.3,146,-4.6,-12.6,1.5
+First Frontenac,Frontenac,Ontario,Canada,2022-05-06,12.6,92,15.7,7.0,0.0
+First Frontenac,Frontenac,Ontario,Canada,2022-05-07,17.9,118,13.6,3.7,0.0
+First Frontenac,Frontenac,Ontario,Canada,2022-05-08,11.8,87,16.9,3.8,0.0
 Bad Echo,Bon Echo,Ontario,Canada,2022-05-13,3.8,49,27.7,16.1,0.0
 Bad Echo,Bon Echo,Ontario,Canada,2022-05-14,6.6,46,27.1,13.2,3.9
 Bad Echo,Bon Echo,Ontario,Canada,2022-05-15,3.8,27,25.4,13.0,1.6
 Witchy Waterslide,Algonquin,Ontario,Canada,2022-07-21,5.3,57,26.4,19.2,0.1
 Witchy Waterslide,Algonquin,Ontario,Canada,2022-07-22,9.7,79,27.3,16.4,0.0
 Witchy Waterslide,Algonquin,Ontario,Canada,2022-07-23,4.3,50,28.3,18.8,5.0
+Charleston Lake,Charleston Lake,Ontario,Canada,2022-08-13,8.2,80,25.0,17.7,0.0
+Charleston Lake,Charleston Lake,Ontario,Canada,2022-08-14,3.5,26,25.2,15.6,0.0
 Hawk Ridge,Halfway Lake,Ontario,Canada,2022-09-03,3.2,67,19.3,10.0,0.0
 Hawk Ridge,Halfway Lake,Ontario,Canada,2022-09-04,14.0,115,17.2,7.8,0.0
 Pukaskwa Loop,Pukaskwa,Ontario,Canada,2022-09-06,20.9,288,18.7,14.1,0.0
 Pukaskwa Loop,Pukaskwa,Ontario,Canada,2022-09-07,8.8,76,23.4,13.2,0.1
 Giant's Toe Birding,Sleeping Giant,Ontario,Canada,2022-09-08,12.4,103,22.0,18.2,0.6
-Giant's Toe Birding,Sleeping Giant,Ontario,Canada,2022-09-09,20.3,470,19.5,12.0,22.4
+Giant's Toe Birding,Sleeping Giant,Ontario,Canada,2022-09-09,20.3,478,19.5,12.0,22.4
 Towab,Lake Superior,Ontario,Canada,2022-09-12,10.1,198,19.0,14.9,6.8
-Towab,Lake Superior,Ontario,Canada,2022-09-13,10.1,229,20.3,13.5,0.0
+Towab,Lake Superior,Ontario,Canada,2022-09-13,10.1,230,20.3,13.5,0.0
+McKenzie,Mississagi,Ontario,Canada,2022-09-15,18.7,364,14.5,10.9,4.5
+McKenzie,Mississagi,Ontario,Canada,2022-09-16,8.9,111,12.8,10.4,9.2
 Brule Bushwack,Algonquin,Ontario,Canada,2022-10-14,9.4,85,8.9,5.0,0.0
 Brule Bushwack,Algonquin,Ontario,Canada,2022-10-15,1.4,20,8.6,3.3,5.6
 Brule Bushwack,Algonquin,Ontario,Canada,2022-10-16,14.3,100,7.6,0.5,1.8
 Brule Bushwack,Algonquin,Ontario,Canada,2022-10-17,8.1,26,7.1,-0.1,4.7
-Mizzy Lake,Algonquin,Ontario,Canada,2023-03-18,5.2,54,-3.8,-9.5,1.1
-Mizzy Lake,Algonquin,Ontario,Canada,2023-03-19,6.2,44,-7.5,-15.5,0.4
+Mizzy Lake,Algonquin,Ontario,Canada,2023-03-18,5.3,54,-3.8,-9.5,1.1
+Mizzy Lake,Algonquin,Ontario,Canada,2023-03-19,6.2,43,-7.5,-15.5,0.4
 Snake Lake,Queen Elizabeth II,Ontario,Canada,2023-05-05,9.5,94,13.2,4.8,0.0
 Snake Lake,Queen Elizabeth II,Ontario,Canada,2023-05-06,5.8,34,18.5,4.3,0.0
 Snake Lake,Queen Elizabeth II,Ontario,Canada,2023-05-07,9.5,95,17.0,5.2,1.1
@@ -42,13 +54,24 @@ La Cloche Silhouette,Killarney,Ontario,Canada,2023-08-27,19.1,365,21.1,12.7,0.0
 La Cloche Silhouette,Killarney,Ontario,Canada,2023-08-28,12.9,220,20.9,12.7,0.0
 La Cloche Silhouette,Killarney,Ontario,Canada,2023-08-29,7.7,259,17.2,11.6,8.7
 La Cloche Silhouette,Killarney,Ontario,Canada,2023-08-30,16.7,268,18.2,9.1,2.2
-La Cloche Silhouette,Killarney,Ontario,Canada,2023-08-31,21.0,281,20.6,8.1,0.0
+La Cloche Silhouette,Killarney,Ontario,Canada,2023-08-31,21.0,291,20.6,8.1,0.0
+Mount Marcy,High Peaks,New York,USA,2023-09-30,9.7,305,19.4,11.2,0.0
+Mount Marcy,High Peaks,New York,USA,2023-10-01,13.4,1058,19.8,10.6,0.0
+Mount Marcy,High Peaks,New York,USA,2023-10-02,13.1,281,20.6,5.2,0.0
 Sheldon Lake,Queen Elizabeth II,Ontario,Canada,2023-10-14,6.6,40,12.4,6.1,0.0
 Sheldon Lake,Queen Elizabeth II,Ontario,Canada,2023-10-15,11.3,93,7.1,6.3,2.1
 Algonquin Pinnacle,Algonquin,Ontario,Canada,2023-12-02,12.4,230,-0.6,-8.1,0.0
 Algonquin Pinnacle,Algonquin,Ontario,Canada,2023-12-03,12.4,83,-3.5,-8.8,1.9
 Track and Tower,Algonquin,Ontario,Canada,2024-01-27,3.1,37,2.0,-0.5,0.0
-Track and Tower,Algonquin,Ontario,Canada,2024-01-28,5.5,140,1.0,-1.6,0.0
+Track and Tower,Algonquin,Ontario,Canada,2024-01-28,5.5,141,1.0,-1.6,0.0
+Johns Brook Lodge,High Peaks,New York,USA,2024-03-09,8.5,407,2.9,-1.1,14.0
+Johns Brook Lodge,High Peaks,New York,USA,2024-03-10,5.5,7,1.0,-1.5,23.2
+Cat Mountain Eclipse,Five Ponds,New York,USA,2024-04-06,11.5,83,2.6,-0.8,0.0
+Cat Mountain Eclipse,Five Ponds,New York,USA,2024-04-07,8.9,80,6.7,-3.1,0.0
+Cat Mountain Eclipse,Five Ponds,New York,USA,2024-04-08,10.2,159,14.1,0.7,0.0
+Wet Wolfjaw,High Peaks,New York,USA,2024-06-29,5.8,468,17.2,14.4,27.7
+Wet Wolfjaw,High Peaks,New York,USA,2024-06-30,3.1,399,21.8,12.6,1.7
+Wet Wolfjaw,High Peaks,New York,USA,2024-07-01,6.2,16,21.4,10.4,0.7
 Slide Lake Loop,Frontenac,Ontario,Canada,2024-08-16,7.2,28,28.2,21.5,1.3
 Slide Lake Loop,Frontenac,Ontario,Canada,2024-08-17,17.1,123,25.1,19.3,16.1
 Slide Lake Loop,Frontenac,Ontario,Canada,2024-08-18,5.8,39,23.6,19.4,3.0
@@ -58,12 +81,15 @@ Long Range Traverse,Gros Morne,Newfoundland,Canada,2024-09-15,9.8,586,12.3,7.4,0
 Long Range Traverse,Gros Morne,Newfoundland,Canada,2024-09-16,11.2,415,16.2,8.8,5.1
 Long Range Traverse,Gros Morne,Newfoundland,Canada,2024-09-17,19.8,416,22.9,11.5,0.0
 Green Gardens,Gros Morne,Newfoundland,Canada,2024-09-19,3.8,32,15.6,11.5,0.0
-Green Gardens,Gros Morne,Newfoundland,Canada,2024-09-20,11.4,313,14.5,9.9,0.0
+Green Gardens,Gros Morne,Newfoundland,Canada,2024-09-20,11.2,305,14.5,9.9,0.0
 John on the Bruce,Smokey Head - White Bluff,Ontario,Canada,2024-10-04,6.5,79,17.6,12.9,0.0
 John on the Bruce,Smokey Head - White Bluff,Ontario,Canada,2024-10-05,8.1,86,16.3,10.3,0.0
-John on the Bruce,Smokey Head - White Bluff,Ontario,Canada,2024-10-06,6.6,71,19.9,12.7,8.6
+John on the Bruce,Smokey Head - White Bluff,Ontario,Canada,2024-10-06,6.6,73,19.9,12.7,8.6
+McCrae Lake,McCrae Lake,Ontario,Canada,2024-10-12,3.8,13,10.9,8.1,0.0
+McCrae Lake,McCrae Lake,Ontario,Canada,2024-10-13,10.5,53,14.4,6.3,0.0
+McCrae Lake,McCrae Lake,Ontario,Canada,2024-10-14,2.4,14,8.1,4.0,0.1
 Logging Museum,Algonquin,Ontario,Canada,2024-12-14,0.9,1,-4.6,-12.1,0.0
-Logging Museum,Algonquin,Ontario,Canada,2024-12-15,0.8,5,-4.3,-11.7,0.0
+Logging Museum,Algonquin,Ontario,Canada,2024-12-15,0.7,5,-4.3,-11.7,0.0
 Silver Peak,Killarney,Ontario,Canada,2025-05-03,4.0,34,10.9,4.2,0.0
 Silver Peak,Killarney,Ontario,Canada,2025-05-04,15.8,335,18.2,2.9,0.0
 Silver Peak,Killarney,Ontario,Canada,2025-05-05,0.6,3,21.4,4.8,0.0
@@ -84,29 +110,34 @@ Lion's Head,Lion's Head,Ontario,Canada,2025-07-19,10.4,83,22.2,14.9,0.5
 Superior Sand Spit,Lake Superior,Ontario,Canada,2025-07-24,5.9,56,21.5,13.2,7.9
 Superior Sand Spit,Lake Superior,Ontario,Canada,2025-07-25,6.2,155,18.6,12.1,0.0
 Grassy Agony,Riding Mountain,Manitoba,Canada,2025-07-30,16.2,41,21.5,14.9,0.0
-Grassy Agony,Riding Mountain,Manitoba,Canada,2025-07-31,13.2,24,21.6,11.3,0.0
+Grassy Agony,Riding Mountain,Manitoba,Canada,2025-07-31,13.2,26,21.6,11.3,0.0
 Bertha Lake,Waterton Lakes,Alberta,Canada,2025-08-14,6.0,505,19.2,9.1,1.1
-Bertha Lake,Waterton Lakes,Alberta,Canada,2025-08-15,12.0,110,19.2,8.3,0.2
+Bertha Lake,Waterton Lakes,Alberta,Canada,2025-08-15,12.0,113,19.2,8.3,0.2
 Johnston Canyon,Banff,Alberta,Canada,2025-08-17,17.0,626,15.9,8.6,0.1
-Johnston Canyon,Banff,Alberta,Canada,2025-08-18,23.5,135,19.0,2.5,0.0
+Johnston Canyon,Banff,Alberta,Canada,2025-08-18,23.5,137,19.0,2.5,0.0
 Tonquin Valley,Jasper,Alberta,Canada,2025-08-22,9.2,509,18.2,8.8,0.0
 Tonquin Valley,Jasper,Alberta,Canada,2025-08-23,15.4,337,18.9,5.4,0.0
 Tonquin Valley,Jasper,Alberta,Canada,2025-08-24,24.5,263,25.1,10.6,0.0
 Joffre Lakes,Joffre Lakes,British Columbia,Canada,2025-08-27,4.6,358,26.8,16.7,0.0
-Joffre Lakes,Joffre Lakes,British Columbia,Canada,2025-08-28,4.7,9,24.7,11.9,0.0
+Joffre Lakes,Joffre Lakes,British Columbia,Canada,2025-08-28,4.7,12,24.6,11.9,0.0
 Buchan Bay,Okanagan Mountain,British Columbia,Canada,2025-10-10,11.8,246,20.7,12.7,0.2
 Buchan Bay,Okanagan Mountain,British Columbia,Canada,2025-10-11,11.8,298,13.3,9.2,2.1
 Icey Grotto,Bruce Peninsula,Ontario,Canada,2025-12-16,5.8,23,2.3,-1.8,0.2
 Icey Grotto,Bruce Peninsula,Ontario,Canada,2025-12-17,3.1,7,3.4,1.4,0.0
+Masters of None,,British Columbia,Canada,2026-05-02,5.6,138,17.3,6.2,0.0
+Masters of None,,British Columbia,Canada,2026-05-03,8.3,148,18.5,8.2,0.0
 Okanagan Mountain,Okanagan Mountain,British Columbia,Canada,2026-05-22,14.8,1167,18.1,10.9,0.3
-Okanagan Mountain,Okanagan Mountain,British Columbia,Canada,2026-05-23,15.2,264,26.0,10.3,0.1
+Okanagan Mountain,Okanagan Mountain,British Columbia,Canada,2026-05-23,14.4,250,24.5,10.3,0.1
 Spectrum Lake,Monashee,British Columbia,Canada,2026-06-24,5.8,179,25.4,16.1,0.6
 Spectrum Lake,Monashee,British Columbia,Canada,2026-06-25,9.3,780,21.3,14.4,6.6
 Spectrum Lake,Monashee,British Columbia,Canada,2026-06-26,5.8,65,17.1,11.6,3.6
+Banff Porcupines,Banff,Alberta,Canada,2026-07-06,12.9,656,17.5,10.0,0.0
+Banff Porcupines,Banff,Alberta,Canada,2026-07-07,16.8,232,18.9,4.7,0.0
+Banff Porcupines,Banff,Alberta,Canada,2026-07-08,12.9,119,19.7,7.6,0.2
 Orphan Lake,Lake Superior,Ontario,Canada,2026-07-10,3.3,28,24.8,19.1,0.4
 Orphan Lake,Lake Superior,Ontario,Canada,2026-07-11,0.3,1,26.8,15.4,0.0
 Orphan Lake,Lake Superior,Ontario,Canada,2026-07-12,8.7,210,23.1,15.8,1.3
 Heaven's Gate,Heaven's Gate,Ontario,Canada,2026-10-13,3.2,71,12.0,8.0,1.1
 Heaven's Gate,Heaven's Gate,Ontario,Canada,2026-10-14,6.5,205,11.2,7.6,0.0
 Head to Knees,Sleeping Giant,Ontario,Canada,2026-10-16,6.1,85,8.7,4.2,0.0
-Head to Knees,Sleeping Giant,Ontario,Canada,2026-10-17,25.8,977,10.1,5.3,0.0
+Head to Knees,Sleeping Giant,Ontario,Canada,2026-10-17,25.8,987,10.1,5.3,0.0
