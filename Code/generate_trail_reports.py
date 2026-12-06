@@ -162,10 +162,11 @@ def addTable(fig, dayRows, columns, top, totals=None):
     return bottom
 
 
-def buildTitlePage(trailName, trail, dayRows):
+def buildTitlePage(trailName, trail, trailNumber, dayRows):
     fig = plt.figure(figsize=(PAGE_WIDTH, PAGE_HEIGHT), dpi=PAGE_DPI)
 
     fig.text(0.5, TITLE_TOP, trailName, ha="center", va="top", fontsize=TITLE_FONTSIZE, fontweight="bold")
+    fig.text(CONTENT_LEFT, TITLE_TOP, str(trailNumber), ha="left", va="top", fontsize=TITLE_FONTSIZE, fontweight="bold")
 
     location = formatLocation(trail)
     if location:
@@ -217,6 +218,10 @@ def buildTrailReport(trailName, myTrails, myDays):
     if trailRows.empty:
         raise ValueError(f"{trailName!r} not found in {MY_TRAILS_CSV}")
     trail = trailRows.iloc[0]
+    # my_trails.csv is kept in chronological order, so a row's position in it (not
+    # in this script's own alphabetical-by-filename iteration order) is its trip
+    # number among every trip recorded - including ones with no GPX/report yet.
+    trailNumber = trailRows.index[0] + 1
 
     dayRows = myDays[myDays.trail_name == trailName].copy()
     if dayRows.empty:
@@ -225,7 +230,7 @@ def buildTrailReport(trailName, myTrails, myDays):
     dayRows = dayRows.sort_values("date")
     dayRows["date"] = dayRows["date"].dt.strftime("%Y-%b-%d")
 
-    titleFig = buildTitlePage(trailName, trail, dayRows)
+    titleFig = buildTitlePage(trailName, trail, trailNumber, dayRows)
     detailFig = buildDetailPage(trailName, dayRows)
 
     REPORTS_DIR.mkdir(parents=True, exist_ok=True)
