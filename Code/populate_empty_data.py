@@ -87,10 +87,6 @@ def haversine(lat1, lon1, lat2, lon2):
     return 2 * earthRadius * math.asin(math.sqrt(a))
 
 
-# ---------------------------------------------------------------------------
-# GPX / geospatial
-# ---------------------------------------------------------------------------
-
 def nearestPointIndex(points, lat, lon, searchStart):
     """Nearest trackpoint at or after searchStart."""
     candidates = points[searchStart:]
@@ -99,11 +95,10 @@ def nearestPointIndex(points, lat, lon, searchStart):
 
 
 def findCampsiteBoundaries(points, campsites):
-    """Index into points of each campsite, in visit order. Campsites are assumed to be
-    listed in visit order, so each one only searches the track after the previous one's
-    match; after a match, the whole local dwell cluster around it is skipped too -
-    otherwise a loop trail passing within a few meters of the same spot twice would snap
-    two different overnight stays onto the same cluster."""
+    """Index into points of each campsite, in visit order. After a match, the local
+    dwell cluster around it is also skipped - otherwise a loop trail passing within a
+    few meters of the same spot twice could snap two different overnight stays onto
+    the same cluster."""
     boundaries = []
     searchStart = 0
     for lat, lon in campsites:
@@ -123,12 +118,10 @@ def findCampsiteBoundaries(points, campsites):
 def closeLoop(points):
     """If a loop trail's last trackpoint is within LOOP_CLOSURE_RADIUS_METERS of its
     first, GPS/DEM noise can leave them with slightly different recorded elevations
-    even though they're the same spot - which would otherwise show up as a non-zero
-    net elevation change over the trail. Snapping the last point onto the first
-    guarantees total elevation gain equals total elevation loss, as a true loop's
-    should. Also reports whether it did this, so the caller can exclude the resulting
-    synthetic final segment (real distance, fabricated elevation change) from slope
-    stats - it's not a real measured slope."""
+    even though they're the same spot. Snapping the last point onto the first
+    guarantees total elevation gain equals loss, as a true loop's should. Also reports
+    whether it did this, so the caller can exclude the resulting synthetic final
+    segment from slope stats."""
     first, last = points[0], points[-1]
     if haversine(first[0], first[1], last[0], last[1]) < LOOP_CLOSURE_RADIUS_METERS:
         return points[:-1] + [first], True
@@ -175,8 +168,7 @@ def parseTrailTrack(trail, numDays):
 
     elevations = np.array([point[2] for point in points])
     slopeAngles = np.degrees(np.arctan2(np.abs(np.diff(elevations)), np.diff(cumulativeDist)))
-    # The final segment's elevation change is fabricated by closeLoop, not measured -
-    # excluded from slope stats so it can't surface as a (possibly steep) max/avg slope.
+    # Excludes closeLoop's synthetic final segment from slope stats (see its docstring).
     slopeValid = np.ones(len(slopeAngles), dtype=bool)
     if loopClosed:
         slopeValid[-1] = False
@@ -197,8 +189,7 @@ def parseTrailTrack(trail, numDays):
         dayElevations = elevations[startIdx:endIdx + 1]
         daySlopeAngles = slopeAngles[startIdx:endIdx]
         daySlopeValid = slopeValid[startIdx:endIdx]
-        # Falls back to the full (unmasked) set on the off chance a day is nothing but
-        # that excluded final segment, rather than erroring on an empty max/mean.
+        # Falls back to the unmasked set if a day is nothing but the excluded segment.
         validDaySlopeAngles = daySlopeAngles[daySlopeValid] if daySlopeValid.any() else daySlopeAngles
         endLat, endLon, endElevation = points[endIdx]
 
@@ -243,10 +234,6 @@ def parseTrailTrack(trail, numDays):
     }
 
 
-# ---------------------------------------------------------------------------
-# Weather
-# ---------------------------------------------------------------------------
-
 def fetchHourlyArchive(latitude, longitude, elevation, date, cache):
     """One day's full hourly temperature/precipitation series at a location, cached by
     (rounded location, elevation, date) so re-running the script - or sampling the same
@@ -284,10 +271,9 @@ def weatherAtHour(latitude, longitude, elevation, baseDate, hour, cache):
 
 
 def hikingWindowHours(dayDistanceKm, totalDays, isFirstDay, isLastDay):
-    """The hiking window is centered on BASE_MIDPOINT_HOUR, shifted later on day 1 and
-    earlier on the last day of multi-day trips (leaving later and returning earlier on
-    travel days); single-day trips stay centered. Window duration comes from the day's
-    distance and an assumed hiking pace."""
+    """Window centered on BASE_MIDPOINT_HOUR, shifted later on day 1 and earlier on the
+    last day of multi-day trips (travel days start late, end early); single-day trips
+    stay centered. Duration comes from the day's distance and an assumed hiking pace."""
     midpoint = BASE_MIDPOINT_HOUR
     if totalDays > 1:
         if isFirstDay:
@@ -299,9 +285,8 @@ def hikingWindowHours(dayDistanceKm, totalDays, isFirstDay, isLastDay):
 
 
 def dayWeatherStats(points, cumulativeDist, startIdx, endIdx, windowStart, windowEnd, date, cache):
-    """One (timestamp, temp, precipitation) row per hour actually hiked within
-    [windowStart, windowEnd], each with its own location interpolated along the track by
-    assuming constant pace from the window's start."""
+    """One row per hiked hour in [windowStart, windowEnd], each sampled at the track
+    position reached by assuming constant pace from the window's start."""
     dayStartDist = cumulativeDist[startIdx]
     localCumDist = [cumulativeDist[i] - dayStartDist for i in range(startIdx, endIdx + 1)]
 
@@ -316,17 +301,14 @@ def dayWeatherStats(points, cumulativeDist, startIdx, endIdx, windowStart, windo
 
 
 def campHourlyWeather(lat, lon, elevation, date, fromHour, toHour, cache):
-    """One (timestamp, temp, precipitation) row per hour spent stationary at camp, from
-    fromHour up to but excluding toHour, both relative to date's midnight - typically the
-    overnight stretch between one day's hiking window ending and the next day's
-    beginning, which otherwise has no weather data at all."""
+    """One row per hour stationary at camp, from fromHour up to but excluding toHour
+    (both relative to date's midnight)."""
     return [weatherAtHour(lat, lon, elevation, date, hour, cache) for hour in range(fromHour, toHour)]
 
 
 def fetchTrackHourlyWeather(trail, numDays, track, cache):
-    """Hourly weather for a trail WITH a GPX track: each day's hiking hours are sampled
-    at the track position reached by that hour (assuming constant pace), and the
-    overnight hours between days are sampled at that night's campsite."""
+    """Hourly weather for the whole trip: each day's hiking hours are sampled along the
+    track, and overnight hours are sampled at that night's campsite."""
     points = track["points"]
     segmentBounds = track["segmentBounds"]
     cumulativeDist = track["cumulativeDist"]
@@ -348,9 +330,8 @@ def fetchTrackHourlyWeather(trail, numDays, track, cache):
         ):
             hourRows.append({"datetime": timestamp, "temperature": temp, "precipitation": precip})
 
-    # Overnight hours at camp, between the end of one day's hiking window and the start
-    # of the next - stationary at that night's campsite (not interpolated along the
-    # track), since otherwise the whole overnight stretch would have no weather data.
+    # Overnight hours at camp, between one day's hiking window ending and the next's
+    # beginning - otherwise that stretch has no weather data at all.
     for nightNumber in range(numDays - 1):
         date, _, windowEnd = dayWindows[nightNumber]
         _, nextWindowStart, _ = dayWindows[nightNumber + 1]
@@ -364,9 +345,8 @@ def fetchTrackHourlyWeather(trail, numDays, track, cache):
             hourRows.append({"datetime": timestamp, "temperature": temp, "precipitation": precip})
 
     hourly = pd.DataFrame(hourRows).sort_values("datetime").reset_index(drop=True)
-    # Each hour's day is whichever calendar date it actually falls on - so of an
-    # overnight stretch spanning midnight, the hours before midnight count toward the
-    # day you arrived at camp, and the hours after count toward the day you leave it.
+    # Each hour's day is whichever calendar date it actually falls on, so an overnight
+    # stretch spanning midnight splits across the two adjacent days.
     hourly["day"] = [(timestamp.date() - trail.start_date).days + 1 for timestamp in hourly.datetime]
     return hourly[["day", "datetime", "temperature", "precipitation"]].round({"temperature": 1, "precipitation": 1})
 
@@ -406,10 +386,6 @@ def aggregateDaily(hourly, startDate, numDays):
     daily["date"] = [startDate + timedelta(days=day - 1) for day in daily.index]
     return daily.reset_index(drop=True).round({"max_temp": 1, "min_temp": 1, "precipitation": 1})
 
-
-# ---------------------------------------------------------------------------
-# Per-trail assembly
-# ---------------------------------------------------------------------------
 
 def fillMissing(trail, fields, values):
     for field in fields:

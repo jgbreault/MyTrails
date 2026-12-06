@@ -36,17 +36,14 @@ PAGE_WIDTH, PAGE_HEIGHT = 8.5, 11
 PAGE_DPI = 300
 CONTENT_LEFT, CONTENT_RIGHT = 0.07, 0.93
 PAGE_BOTTOM = 0.04
-# Where the trail name's top sits on page 1.
 TITLE_TOP = 0.97
-# Kept well above the plot images' own titles (~17pt once those plots are scaled down
-# to the page's content width) so the trail name still reads as the top of the
-# hierarchy, while leaving most of page 1's height for the table and route map.
+# Kept well above the plot images' own titles (~17pt once scaled to the page's
+# content width), so the trail name still reads as the top of the hierarchy.
 TITLE_FONTSIZE = 22
 LOCATION_FONTSIZE = 13
-# Where both pages' tables start - page 1's below its title/location block, page 2's
-# at the same height so the two pages line up despite page 1 having that extra block.
+# Both pages' tables start here - page 2's matches page 1's despite page 1 having
+# an extra title/location block above its table, so the two pages line up.
 TABLE_TOP = 0.91
-# Vertical gap between stacked elements (table -> image, image -> image).
 ELEMENT_GAP = 0.02
 
 DISTANCE_TABLE_COLUMNS = [
