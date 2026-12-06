@@ -42,7 +42,7 @@ Run it from inside `Code/`, since its paths are relative to that folder.
 ![Weather summary](Plots/My_Trails/Multi_Trail_Plots/MyBackpackingTrailsWeatherSummary.png)
 ![Day count by day of year](Plots/My_Trails/Multi_Trail_Plots/MyBackpackingTrailsDayCountbyDayofYear.png)
 ![Day count by day of week and month](Plots/My_Trails/Multi_Trail_Plots/MyBackpackingTrailsDayCountbyDayofWeekandMonth.png)
-![Trail count by difficulty and enjoyment](Plots/USA_Trails/USABackpackingTrailsTrailCountbyDifficultyandEnjoyment.png)
+![Elevation gain vs. distance by difficulty](Plots/USA_Trails/USABackpackingTrailsElevationGainvsDistancebyDifficulty.png)
 ![Elevation gain vs. distance with estimated difficulty](Plots/My_Trails/Multi_Trail_Plots/MyBackpackingTrailsElevationGainvsDistancewithEstimatedDifficulty.png)
 ![Example route map](Plots/My_Trails/Single_Trail_Plots/Route_Maps/Laugavegur.png)
 ![Example distance, elevation, and slope profile](Plots/My_Trails/Single_Trail_Plots/Elevation_Distance/Laugavegur.png)
